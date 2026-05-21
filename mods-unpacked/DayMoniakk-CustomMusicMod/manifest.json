@@ -1,0 +1,42 @@
+{
+    "name": "CustomMusicMod",
+    "namespace": "DayMoniakk",
+    "version_number": "1.0.0",
+    "description": "A mod to inject custom music in the game.",
+    "website_url": "https://github.com/DayMoniakk/CustomMusic-Brotato-Mod",
+    "dependencies": [
+    ],
+    "extra": {
+        "godot": {
+            "authors": ["DayMoniakk"],
+            "tags": ["Music"],
+            "description_rich": "",
+            "optional_dependencies": [],
+            "load_before": [],
+            "incompatibilities": [
+                "DayMoniakk-NeuroMod"
+            ],
+            "compatible_mod_loader_version": ["6.2.0"],
+            "compatible_game_version": ["1.1.15.2"],
+            "config_schema": {
+                "title": "CustomMusicMod Config",
+                "description": "Config for CustomMusicMod",
+                "type": "object",
+                "properties": {
+                    "Enable Custom Music": {
+                        "type": "boolean",
+                        "default": true
+                    },
+                    "Use Custom Music Folder": {
+                        "type": "boolean",
+                        "default": false
+                    },
+                    "Custom Music Folder Path": {
+                        "type": "string",
+                        "default": "C:\\Your_Username\\Your Music Folder"
+                    }
+                }
+            }
+        }
+    }
+}
